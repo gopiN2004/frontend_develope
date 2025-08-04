@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #box{
+        background-color: aqua;
+        width:200px;
+        height:200px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 10px 10px 15px black;
+        animation-name: mybox;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+        position: relative;
+
+
+    }
+    #box1{
+        background-color: aqua;
+        width:200px;
+        height:200px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 10px 10px 15px black;
+        animation-name: mybox1;
+        animation-duration: 6s;
+        animation-iteration-count: infinite;
+        margin-top: 250px;
+        position: relative;
+
+
+    }
+    @keyframes mybox1{
+       /* 10%{opacity: 0;}
+        20%{
+            opacity: 0.1;}
+            30%{
+                opacity:0.3;}
+                40%{
+                    opacity:40;
+                }
+                50%{
+                    opacity:0.5;
+                }
+        }*/
+        0%{
+            left:0px;top:0px;}
+        50%{
+            left:200px;
+            top:200px;}
+        100%{left:0px;
+        top:0px;}}
+    
+    @keyframes mybox{
+        20%{
+            background-color: chartreuse; color:aliceblue;left:0px;top:0px;}
+            40%{
+                background-color: crimson; color:blue;left:200px;top:0px;}
+               60% {
+                background-color: goldenrod; color:red;left:200px;top:200px;}
+               80% {
+                background-color: green; color:orangered;left:0px;top:200px;}
+              100%{
+                background-color:darkorchid;color:yellow;left:0px;top:0px;}
+
+        }
+
+    
+    h1{
+        padding-top: 70px;
+        text-shadow: 2px 2px red;
+        font-family: fantasy;
+        text-decoration: underline;
+        text-decoration-color:blue;
+        letter-spacing: 2px;
+        font-size: 30px;
+
+    }
+</style>
+
+<body>
+    <div align="center" id="box">
+<h1>Thank you</h1>
+    </div>
+    <div id="box1">
+        <h1>Thank you</h1>
+    </div>
+</body>
+</html>

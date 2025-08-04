@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: aliceblue;
+        }
+        .header{
+            color:white;
+            padding:20px;
+            margin-bottom:20px;
+            text-align: center;
+            background: linear-gradient(135deg,blue, blue, blue);       }
+            h1{
+                font-size: 25px;
+                margin-bottom: 20px;
+            }
+            .container{
+                max-width: 1200px;
+                max-width:50px auto;
+                /* background-color:rgb(252, 249, 249); */
+                padding: 50px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                height: 500px;px;
+                width:1200px;
+            }
+            
+        .row{
+
+            max-width: 500px;
+                /* max-width:50px auto;
+                background-color:antiquewhite; */
+                padding: 20px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                position:relative;
+                top:55px;
+                left:50px
+
+                
+        
+        }
+        
+        .footer{
+             color: white;
+            padding:20px;
+            position:fixed;
+            width:100%;
+            bottom: 0;
+            left: 0;
+            text-align: center;
+            background: linear-gradient(135deg,blue, blue, blue); 
+
+            }
+            .coloumn{
+                
+            max-width: 500px;
+                max-width:50px auto;
+               /* background-color:antiquewhite;*/
+                padding: 20px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                position:relative;
+                left:600px;
+                bottom:300px;
+            }
+    
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1> Age and Distance converter</h1>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="converter-section">
+
+                        <label for="dob">Date Of Birth</label>
+                        <input type="date" id="dob"class="form-control">
+            </div>
+            <button class="btn btn-primary mt-3" onclick="calculateAge()">Calaculate age</button>
+                    <div class="result">
+                        <p>Age in Years:<span id="years"></span></p>
+                        <p>Age in Months:<span id="months"></span></p>
+                        <p>Age in Hours:<span id="hours"></span></p>
+                        <p>Age in Minutes:<span id="minutes"></span></p>
+                        <p>Age in Seconds:<span id="seconds"></span></p>
+                    </div>
+                </div>
+            </div>
+        <!-- <div class="col-md-6">
+            <div class="coloumn">
+            <div class="converter-section">
+                <h2>distance converter</h2>
+                <div class="from-group">
+                    <label for="distance">Distance:</label>
+                    <input type="number"id="distance"class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="unit">unit:</label>
+                    <select id="unit" class="form-control">
+                        <option value="km">Kilometer</option>
+                        <option value="m">meters</option>
+                        <option value="in">inches</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary mt-3" onclick="convertdistance()">convert</button>
+                <p><span id="km"></span>kilometer</p>
+                <p><span id="m"></span>meter</p>
+                <p><span id="in"></span>inches</p> -->
+
+            </div>
+            </div>
+            </div>
+
+        <div class="footer">
+        <p>@2023 Age and Distance Calculator. all right resreved</p>
+        </div>
+         <!-- <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>  -->
+         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        
+            <script>
+               function calculateAge(){
+                    var dob=document.getElementById('dob').value;
+                    var today=new Date();
+                    var birthdate=new Date(dob);
+                    var ageInYears=today.getFullYear()-birthdate.getFullYear();
+                    var ageInMonths=(ageInYears*21)+(today.getMonth()-birthdate.getMonth());
+                    var ageInHours=ageInYears*365*24;
+                    var ageInMinutes=ageInYears*365*24*60;
+                    var ageInSeconds=ageInYears*365*24*60*60;
+
+                    document.getElementById('years').textcontent=ageInYears;
+                    document.getElementById('months').textcontent=ageInMonths;
+                    document.getElementById('hours').textcontent=ageInHours;
+                     document.getElementById('minutes').textcontent=ageInMinutes;
+                     document.getElementById('years').textcontent=ageInSeconds;
+                }
+            </script>
+    
+</body>
+</html>

@@ -1,0 +1,27 @@
+      
+#a{
+    color: white;
+    background-color: maroon;
+    text-align: center;
+
+}
+.b{
+    color:antiquewhite;
+    background-color: brown;
+    text-align: center;
+}
+.c{
+    padding: 140px;
+    border-style: double ;
+    border-color: black;
+    border-width: 10px;
+    border-radius:60px ;
+    margin:20px;
+    text-align: center;
+    box-shadow: 10px 10px 20px  black;
+    text-shadow: 8px 8px black;
+    font-size: 40px;
+}
+body{
+    background-image: url("https://images.pexels.com/photos/381739/pexels-photo-381739.jpeg?cs=srgb&dl=pexels-sevenstorm-juhaszimrus-381739.jpg&fm=jpg");
+}
